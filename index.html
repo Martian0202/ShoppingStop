@@ -8,57 +8,20 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
-    <!-- Navigation Bar -->
+    <!-- Simple Navigation Bar -->
     <nav class="navbar">
-        <div class="nav-container">
+        <div class="nav-container" style="justify-content: space-between; align-items: center;">
             <div class="nav-logo">
                 <h2>Shopping Stop</h2>
-                <p class="tagline">Your One-Stop Destination for Everything You Love</p>
             </div>
-            
-            <div class="nav-search">
-                <div class="search-container">
-                    <select class="search-category">
-                        <option value="all">All Categories</option>
-                        <option value="electronics">Electronics</option>
-                        <option value="fashion">Fashion</option>
-                        <option value="home">Home & Kitchen</option>
-                        <option value="beauty">Beauty</option>
-                    </select>
-                    <input type="text" class="search-input" placeholder="Search for products...">
-                    <button class="search-btn"><i class="fas fa-search"></i></button>
-                </div>
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="deals.html">Deals</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
             </div>
-            
-            <div class="nav-actions">
-                <a href="#" class="nav-link">
-                    <i class="fas fa-user"></i>
-                    <span>My Account</span>
-                </a>
-                <a href="cart.html" class="nav-link cart-link">
-                    <i class="fas fa-shopping-cart"></i>
-                    <span>Cart</span>
-                    <span class="cart-count">0</span>
-                </a>
-            </div>
-        </div>
-        
-        <div class="nav-menu">
-            <ul class="nav-links">
-                <li><a href="index.html" class="active">Home</a></li>
-                <li class="dropdown">
-                    <a href="categories.html">Categories <i class="fas fa-chevron-down"></i></a>
-                    <div class="dropdown-content">
-                        <a href="products.html?category=electronics">Electronics</a>
-                        <a href="products.html?category=fashion">Fashion</a>
-                        <a href="products.html?category=home">Home & Kitchen</a>
-                        <a href="products.html?category=beauty">Beauty</a>
-                        <a href="products.html?category=more">More</a>
-                    </div>
-                </li>
-                <li><a href="deals.html">Deals</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
         </div>
     </nav>
 
@@ -68,14 +31,9 @@
             <div class="hero-text">
                 <h1>Welcome to Shopping Stop</h1>
                 <p>Discover amazing deals on millions of products</p>
-                <button class="cta-button">Shop Now</button>
+                <button class="cta-button" disabled>Shop Now</button>
             </div>
-            <div class="hero-banner">
-                <div class="banner-slide active">
-                    <h3>Up to 50% Off Electronics</h3>
-                    <p>Latest smartphones, laptops, and gadgets</p>
-                </div>
-            </div>
+            <!-- Simplified: no rotating banners -->
         </div>
     </section>
 
@@ -272,6 +230,6 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+
 </body>
 </html>
