@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Shopping Stop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="products.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Shopping Stop</h2>
+                <p class="tagline">Your One-Stop Destination for Everything You Love</p>
+            </div>
+            
+            <div class="nav-search">
+                <div class="search-container">
+                    <select class="search-category">
+                        <option value="all">All Categories</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="fashion">Fashion</option>
+                        <option value="home">Home & Kitchen</option>
+                        <option value="beauty">Beauty</option>
+                    </select>
+                    <input type="text" class="search-input" placeholder="Search for products...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="#" class="nav-link">
+                    <i class="fas fa-user"></i>
+                    <span>My Account</span>
+                </a>
+                <a href="cart.html" class="nav-link cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span>Cart</span>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+        
+        <div class="nav-menu">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="categories.html" class="active">Categories <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="products.html?category=electronics">Electronics</a>
+                        <a href="products.html?category=fashion">Fashion</a>
+                        <a href="products.html?category=home">Home & Kitchen</a>
+                        <a href="products.html?category=beauty">Beauty</a>
+                        <a href="products.html?category=more">More</a>
+                    </div>
+                </li>
+                <li><a href="deals.html">Deals</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a>
+            <span class="separator">></span>
+            <span class="current-page">Products</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="products-layout">
+                <!-- Sidebar Filters -->
+                <aside class="filters-sidebar">
+                    <div class="filter-section">
+                        <h3>Categories</h3>
+                        <div class="filter-group">
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="electronics">
+                                <span class="checkmark"></span>
+                                Electronics (45)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="fashion">
+                                <span class="checkmark"></span>
+                                Fashion (32)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="home">
+                                <span class="checkmark"></span>
+                                Home & Kitchen (28)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="beauty">
+                                <span class="checkmark"></span>
+                                Beauty (19)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="more">
+                                <span class="checkmark"></span>
+                                More (15)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3>Price Range</h3>
+                        <div class="price-range">
+                            <div class="price-inputs">
+                                <input type="number" id="min-price" placeholder="Min" min="0">
+                                <span>to</span>
+                                <input type="number" id="max-price" placeholder="Max" min="0">
+                            </div>
+                            <button class="apply-price-btn">Apply</button>
+                        </div>
+                        <div class="price-presets">
+                            <button class="price-preset" data-min="0" data-max="50">Under $50</button>
+                            <button class="price-preset" data-min="50" data-max="100">$50 - $100</button>
+                            <button class="price-preset" data-min="100" data-max="500">$100 - $500</button>
+                            <button class="price-preset" data-min="500" data-max="1000">$500 - $1000</button>
+                            <button class="price-preset" data-min="1000" data-max="">$1000+</button>
+                        </div>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3>Customer Rating</h3>
+                        <div class="filter-group">
+                            <label class="filter-option">
+                                <input type="checkbox" name="rating" value="4">
+                                <span class="checkmark"></span>
+                                <span class="stars">★★★★☆</span> & Up
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="rating" value="3">
+                                <span class="checkmark"></span>
+                                <span class="stars">★★★☆☆</span> & Up
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="rating" value="2">
+                                <span class="checkmark"></span>
+                                <span class="stars">★★☆☆☆</span> & Up
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3>Brand</h3>
+                        <div class="filter-group">
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="apple">
+                                <span class="checkmark"></span>
+                                Apple (12)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="samsung">
+                                <span class="checkmark"></span>
+                                Samsung (8)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="nike">
+                                <span class="checkmark"></span>
+                                Nike (15)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="adidas">
+                                <span class="checkmark"></span>
+                                Adidas (10)
+                            </label>
+                        </div>
+                    </div>
+
+                    <button class="clear-filters-btn">Clear All Filters</button>
+                </aside>
+
+                <!-- Products Content -->
+                <div class="products-content">
+                    <!-- Results Header -->
+                    <div class="results-header">
+                        <div class="results-info">
+                            <h1 id="page-title">All Products</h1>
+                            <p class="results-count">Showing <span id="results-count">139</span> results</p>
+                        </div>
+                        
+                        <div class="sort-options">
+                            <label for="sort-select">Sort by:</label>
+                            <select id="sort-select">
+                                <option value="relevance">Relevance</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="rating">Customer Rating</option>
+                                <option value="newest">Newest First</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Products Grid -->
+                    <div class="products-grid" id="products-grid">
+                        <!-- Products will be dynamically loaded here -->
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="page-btn" id="prev-page" disabled>
+                            <i class="fas fa-chevron-left"></i> Previous
+                        </button>
+                        
+                        <div class="page-numbers">
+                            <button class="page-number active">1</button>
+                            <button class="page-number">2</button>
+                            <button class="page-number">3</button>
+                            <span class="page-dots">...</span>
+                            <button class="page-number">10</button>
+                        </div>
+                        
+                        <button class="page-btn" id="next-page">
+                            Next <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Shopping Stop</h3>
+                    <p>Your One-Stop Destination for Everything You Love</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Track Your Order</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Investor Relations</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 1-800-SHOP-STOP</li>
+                        <li><i class="fas fa-envelope"></i> support@shoppingstop.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Commerce St, City, State 12345</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Shopping Stop. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="products.js"></script>
+</body>
+</html>
