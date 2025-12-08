@@ -18,6 +18,10 @@ body {
     padding: 0 20px;
 }
 
+.main-content{
+    height: 55vh;
+}
+
 .navbar {
     background: #ffffff;
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
@@ -645,4 +649,13 @@ body {
 
 .visible {
     display: block;
+}
+
+
+.cata-btn{
+    padding: 10px;
+    border-radius: 8px;
+    border : 1px solid #12347c;
+    background-color: #2563eb;
+    color: white
 }
