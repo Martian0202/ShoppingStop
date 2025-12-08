@@ -18,6 +18,24 @@ body {
     padding: 0 20px;
 }
 
+.contact-container{
+    position: relative;
+    top: 10%;
+    max-width: 25vw;
+    height: 45vh;
+    border: 1px solid;
+    margin: auto;
+    padding: 10px;
+    background: rgba(14, 66, 177, 0.8);
+    border-radius: 15px;
+    color: white;
+}
+
+.contact-container input{
+    padding: 5px;
+    border-radius: 12px;
+}
+
 .main-content{
     height: 55vh;
 }
@@ -375,8 +393,9 @@ body {
 
 .product-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(3 ,1fr);
     gap: 2rem;
+    /* height: 40vh; */
 }
 
 .product-card {
@@ -659,3 +678,19 @@ body {
     background-color: #2563eb;
     color: white
 }
+
+.contact-btn{
+    position: absolute;
+    left:50%;
+    transform: translateX(-50%);
+    padding: 10px;
+    border-radius: 10px;
+    border : 1px solid #12347c;
+    
+}
+
+.contact-container h1 {
+    color: black;
+    text-align: center;
+}
+
