@@ -8,7 +8,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 <body>
-    <!-- Simple Navigation Bar -->
+    
     <nav class="navbar">
         <div class="nav-container" style="justify-content: space-between; align-items: center;">
             <div class="nav-logo">
@@ -25,7 +25,7 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    
     <section class="hero">
         <div class="hero-content">
             <div class="hero-text">
@@ -33,14 +33,15 @@
                 <p>Discover amazing deals on millions of products</p>
                 <button class="cta-button" disabled>Shop Now</button>
             </div>
-            <!-- Simplified: no rotating banners -->
+            
         </div>
     </section>
 
-    <!-- Product Categories -->
+    
     <section class="categories">
         <div class="container">
             <h2>Shop by Category</h2>
+            <button class="news-arrow left-arrow" id="left-arrow" href="news-3.html">&#8592;</button>
             <div class="category-grid">
                 <div class="category-card" data-category="electronics">
                     <div class="category-icon">
@@ -48,7 +49,7 @@
                     </div>
                     <h3>Electronics</h3>
                     <p>Smartphones, Laptops, Gaming</p>
-                    <a href="products.html?category=electronics" class="category-link">Shop Now</a>
+                    <a href="#" class="category-link">Shop Now</a>
                 </div>
                 
                 <div class="category-card" data-category="fashion">
@@ -57,7 +58,7 @@
                     </div>
                     <h3>Fashion</h3>
                     <p>Clothing, Shoes, Accessories</p>
-                    <a href="products.html?category=fashion" class="category-link">Shop Now</a>
+                    <a href="#" class="category-link">Shop Now</a>
                 </div>
                 
                 <div class="category-card" data-category="home">
@@ -66,7 +67,7 @@
                     </div>
                     <h3>Home & Kitchen</h3>
                     <p>Furniture, Appliances, Decor</p>
-                    <a href="products.html?category=home" class="category-link">Shop Now</a>
+                    <a href="#" class="category-link">Shop Now</a>
                 </div>
                 
                 <div class="category-card" data-category="beauty">
@@ -75,7 +76,7 @@
                     </div>
                     <h3>Beauty</h3>
                     <p>Skincare, Makeup, Fragrances</p>
-                    <a href="products.html?category=beauty" class="category-link">Shop Now</a>
+                    <a href="#" class="category-link">Shop Now</a>
                 </div>
                 
                 <div class="category-card" data-category="more">
@@ -84,13 +85,14 @@
                     </div>
                     <h3>More</h3>
                     <p>Books, Sports, Toys & More</p>
-                    <a href="products.html?category=more" class="category-link">Shop Now</a>
+                    <a href="#" class="category-link">Shop Now</a>
                 </div>
             </div>
+            <button class="news-arrow right-arrow" id="right-arrow"  href="news-2.html">&#8594;</button>
         </div>
     </section>
 
-    <!-- Featured Products -->
+    
     <section class="featured-products">
         <div class="container">
             <h2>Featured Products</h2>
@@ -109,8 +111,8 @@
                             <span class="rating-count">(128)</span>
                         </div>
                         <div class="product-price">
-                            <span class="current-price">$699.99</span>
-                            <span class="original-price">$799.99</span>
+                            <span class="current-price">₹6999</span>
+                            <span class="original-price">₹7999</span>
                         </div>
                         <button class="add-to-cart-btn" data-product-id="1">Add to Cart</button>
                     </div>
@@ -130,8 +132,8 @@
                             <span class="rating-count">(256)</span>
                         </div>
                         <div class="product-price">
-                            <span class="current-price">$149.99</span>
-                            <span class="original-price">$199.99</span>
+                            <span class="current-price">₹1499</span>
+                            <span class="original-price">₹1999</span>
                         </div>
                         <button class="add-to-cart-btn" data-product-id="2">Add to Cart</button>
                     </div>
@@ -150,7 +152,7 @@
                             <span class="rating-count">(89)</span>
                         </div>
                         <div class="product-price">
-                            <span class="current-price">$1,299.99</span>
+                            <span class="current-price">₹12,999</span>
                         </div>
                         <button class="add-to-cart-btn" data-product-id="3">Add to Cart</button>
                     </div>
@@ -158,9 +160,14 @@
                 
                 <div class="product-card">
                     <div class="product-image">
-                        <div class="placeholder-image">
-                            <i class="fas fa-tshirt"></i>
-                        </div>
+                        <img 
+                           src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQtv0e4iz3Cp8AtJ-1HhGvok6ydaMt3qCU6Wl2oxzFR-O0z6MFSyCdF3CXRDYSX4pY_zrWUln2FDrd6kSUnbLWgb78twa9zDGpm5WIrLKIhYnmuqkTnlhcHMw"
+                           alt="Designer T-Shirt" 
+                           class="product-img">
+                        <div class="product-badge sale">Sale</div>
+                        <!-- <div class="placeholder-image">
+                            <i class="fas fa-tshirt"></i> -->
+                        <!-- </div> -->
                     </div>
                     <div class="product-info">
                         <h3>Designer T-Shirt</h3>
@@ -169,8 +176,8 @@
                             <span class="rating-count">(342)</span>
                         </div>
                         <div class="product-price">
-                            <span class="current-price">$29.99</span>
-                            <span class="original-price">$39.99</span>
+                            <span class="current-price">₹2999</span>
+                            <span class="original-price">₹3999</span>
                         </div>
                         <button class="add-to-cart-btn" data-product-id="4">Add to Cart</button>
                     </div>
@@ -179,7 +186,7 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
@@ -232,4 +239,5 @@
 
 
 </body>
+<script src="script.js"></script>
 </html>

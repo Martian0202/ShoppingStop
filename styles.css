@@ -12,6 +12,7 @@ body {
 }
 
 .container {
+    position: relative;
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 20px;
@@ -259,8 +260,11 @@ body {
 
 .category-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-auto-flow: column;
     gap: 2rem;
+    overflow: hidden;
+    padding: 4rem;
+    scroll-behavior: smooth;
 }
 
 .category-card {
@@ -271,6 +275,8 @@ body {
     box-shadow: 0 4px 15px rgba(0,0,0,0.1);
     transition: all 0.3s ease;
     cursor: pointer;
+    min-width: 20rem;
+    scroll-behavior: smooth;
 }
 
 .category-card:hover {
@@ -278,6 +284,33 @@ body {
     box-shadow: 0 8px 25px rgba(0,0,0,0.15);
 }
 
+.left-arrow{
+    position: absolute;
+    left: -5%;
+    top: 50%;
+    padding: 10px;
+    background: #f97316;
+    color: white;
+}
+
+.left-arrow:hover{
+    background: #fb923c;
+    transform: translateY(-2px);
+}
+
+.right-arrow{
+    position: absolute;
+    right: -5%;
+    top: 50%;
+    padding: 10px;
+    background: #f97316;
+    color: white;
+}
+
+.right-arrow:hover{
+    background: #fb923c;
+    transform: translateY(-2px);
+}
 .category-icon {
     width: 80px;
     height: 80px;
